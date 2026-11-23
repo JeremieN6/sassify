@@ -7,7 +7,7 @@ tag: Process
 pilier: process
 type: specifique
 hookVideo: "Comment tu empêches une IA d'écrire n'importe quoi à ta place ?"
-statut: brouillon
+statut: publie
 ---
 
 La plupart des gens qui utilisent l'IA pour écrire du contenu cherchent à l'empêcher de refuser. Moi, j'ai construit le mien pour qu'il refuse souvent, et clairement.
