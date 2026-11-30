@@ -1,0 +1,24 @@
+---
+sourceSlug: le-lien-que-j-avais-oublie-entre-mes-propres-projets
+titre: "Le lien que j'avais oublié entre mes propres projets"
+mode: faceless
+dateGeneration: 2026-11-30
+plotlineStatus: demande
+plotlineContentId: cmx35l0qk0000b9l1ptk3gbkv
+---
+
+Video faceless : le script est ecrit par Plotline a partir de l'article entier (voir la video dans Mes creations).
+
+Consigne envoyee :
+Video tiree d'un article de blog de Jeremie, developpeur solo qui construit un portefeuille de SaaS en public.
+Angle : defends UNE these nette, celle de l'article, sans la nuancer. Ne fais pas un resume.
+Accroche possible (la question affichee dans le blog) : "Tu penses aussi au SEO entre tes propres sites ?". Inspire-t'en, mais prefere une phrase plus tranchee du texte si elle existe.
+Ton : direct, tutoiement, adresse a la camera, jamais dramatise ni auto-denigrant.
+Garde-fous a respecter strictement :
+- Ne jamais détailler un incident de sécurité précis (clés, identifiants, mécanique d'une faille)
+- Ne jamais décrire une tentative de contournement des règles d'une plateforme tierce
+- Ne jamais adopter un ton condescendant envers une cible client
+- Ne jamais détailler la mécanique technique exacte d'un outil interne donnant une feuille
+  de route à un concurrent
+- Rester dans le registre "méthode assumée" plutôt que "confession d'erreur amateur"
+- Aucune donnée financière précise sauf validée explicitement au préalable
