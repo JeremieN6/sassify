@@ -7,7 +7,7 @@ tag: Décisions
 pilier: decisions
 type: specifique
 hookVideo: "Tu penses aussi au SEO entre tes propres sites ?"
-statut: brouillon
+statut: publie
 ---
 
 ## Le lien que j'avais oublié entre mes propres projets
