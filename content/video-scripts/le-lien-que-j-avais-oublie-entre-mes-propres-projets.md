@@ -3,7 +3,7 @@ sourceSlug: le-lien-que-j-avais-oublie-entre-mes-propres-projets
 titre: "Le lien que j'avais oublié entre mes propres projets"
 mode: faceless
 dateGeneration: 2026-11-30
-plotlineStatus: demande
+plotlineStatus: pret
 plotlineContentId: cmx35l0qk0000b9l1ptk3gbkv
 ---
 
