@@ -146,7 +146,8 @@
     "pilier": "coulisses-techniques",
     "type": "specifique",
     "hookVideo": "C'est quoi une tâche qui plante sans jamais te prévenir ?",
-    "statut": "a_faire"
+    "statut": "bloque",
+    "raisonBlocage": "Le titre et la question vidéo demandent de raconter un incident technique précis (une vidéo bloquée, une tâche qui plante) avec assez de détail pour alimenter un article cohérent. Or la knowledge-base.md interdit de décrire un incident de sécurité ou d'infrastructure de manière exploitable, et les STORY.md des projets concernés (Plotline, Clippeak) appliquent le même garde-fou : un incident peut être évoqué au niveau de la leçon business, jamais avec le détail technique qui en ferait un contenu de coulisses-techniques réel. Reformuler en restant vague viderait l'article de toute substance, ce qui contredirait le pilier \"coulisses techniques\" et la structure demandée."
   },
   {
     "titre": "J'ai abandonné un bot Telegram déjà prévu, sans avoir écrit une ligne",
