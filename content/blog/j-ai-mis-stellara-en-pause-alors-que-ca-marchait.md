@@ -32,7 +32,7 @@ Mettre en pause ne voulait pas dire couper le produit — il reste accessible, l
 
 ## Ce que j'attends concrètement
 
-L'affiliation a besoin de temps pour qu'on sache si elle apporte vraiment des conversions, ou juste des clics. Le contenu gratuit — horoscope du jour, lexique, fiches par signe — a besoin de s'indexer et de produire un signal SEO lisible. Le tracking d'acquisition mis en place en juillet n'a des données significatives que si on lui laisse quelques semaines tourner sans tout réorganiser entre-temps.
+L'affiliation a besoin de temps pour qu'on sache si elle apporte vraiment des conversions, ou juste des clics. Le contenu gratuit — horoscope du jour, lexique, fiches par signe, [le calculateur de signe lunaire de Stellara](https://stellara.sassify.fr/blog/calculer-signe-lunaire-methode-pas-a-pas) — a besoin de s'indexer et de produire un signal SEO lisible. Le tracking d'acquisition mis en place en juillet n'a des données significatives que si on lui laisse quelques semaines tourner sans tout réorganiser entre-temps.
 
 La prochaine décision sur Stellara doit venir des données, pas d'une intuition.
 
