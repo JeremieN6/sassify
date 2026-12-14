@@ -3,7 +3,7 @@ sourceSlug: j-ai-abandonne-un-bot-telegram-deja-prevu-sans-avoir-ecrit-une-ligne
 titre: "J'ai abandonné un bot Telegram déjà prévu, sans avoir écrit une ligne"
 mode: faceless
 dateGeneration: 2026-12-14
-plotlineStatus: demande
+plotlineStatus: pret
 plotlineContentId: cmxn6pj5b0006nrl19yu1acxz
 ---
 
