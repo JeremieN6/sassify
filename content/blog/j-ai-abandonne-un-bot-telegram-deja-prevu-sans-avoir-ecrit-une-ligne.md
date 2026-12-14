@@ -7,7 +7,7 @@ tag: Process
 pilier: process
 type: specifique
 hookVideo: "Pourquoi as-tu annulé un projet avant même de le commencer ?"
-statut: brouillon
+statut: publie
 ---
 
 Annuler une décision avant d'avoir écrit une seule ligne de code, ce n'est pas renoncer : c'est reconnaître qu'une décision antérieure a rendu la nouvelle inutile. Sur Plotline, j'avais prévu un bot Telegram dès le cadrage initial. Il devait servir à valider chaque contenu avant publication, depuis mon téléphone, sans avoir à ouvrir l'application. La règle fondatrice du produit est qu'aucune publication ne peut partir sans validation humaine explicite. Telegram était censé être le canal qui rendait cette règle praticable au quotidien.
