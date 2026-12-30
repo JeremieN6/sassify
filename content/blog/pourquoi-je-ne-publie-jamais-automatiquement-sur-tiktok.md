@@ -7,7 +7,7 @@ tag: Décisions
 pilier: decisions
 type: specifique
 hookVideo: "Pourquoi refuser l'automatisation sur une plateforme entière ?"
-statut: brouillon
+statut: publie
 ---
 
 Automatiser la publication, c'est souvent présenté comme la décision évidente dès qu'on construit un outil de contenu. Sur TikTok, c'est la mauvaise décision, et je l'ai prise sciemment.
