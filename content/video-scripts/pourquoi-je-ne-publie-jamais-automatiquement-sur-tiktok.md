@@ -3,7 +3,7 @@ sourceSlug: pourquoi-je-ne-publie-jamais-automatiquement-sur-tiktok
 titre: "Pourquoi je ne publie jamais automatiquement sur TikTok"
 mode: faceless
 dateGeneration: 2026-12-30
-plotlineStatus: demande
+plotlineStatus: pret
 plotlineContentId: cmyaauw1b000g0jl1rkahgexm
 ---
 
